@@ -1,0 +1,24 @@
+{
+  "users": [
+    {
+      "id": "9be7",
+      "name": "Pulikonda Guru Venkata Sai Kumar",
+      "phone": "7013147368",
+      "email": "pgvsaikumar7890@gmail.com",
+      "password": "123456789",
+      "company": "NA",
+      "isAgency": "Yes"
+    },
+    {
+      "id": "f098",
+      "name": "Pulikonda Guru Venkata Sai Kumar",
+      "phone": "7013147368",
+      "email": "abcd7890@gmail.com",
+      "password": "123456789",
+      "company": "123456789",
+      "isAgency": "Yes"
+    }
+  ],
+  "profileImages": {},
+  "$schema": "./node_modules/json-server/schema.json"
+}
